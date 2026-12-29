@@ -1,0 +1,64 @@
+/* ===== Paleta Roxana Calderón: azul marino + grises + azules ===== */
+:root {
+  --bs-primary: #16324F;          /* azul marino principal */
+  --bs-primary-rgb: 22, 50, 79;
+  --bs-secondary: #0F2236;        /* azul marino oscuro (menú, títulos) */
+  --bs-secondary-rgb: 15, 34, 54;
+}
+
+/* Portada con degradado de azules */
+.masthead {
+  background-image: linear-gradient(135deg, #0F2236 0%, #16324F 55%, #2F6FB2 100%);
+}
+.masthead-avatar {
+  border: 6px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+/* Menú superior */
+#mainNav .navbar-nav li.nav-item a.nav-link:hover,
+#mainNav .navbar-nav li.nav-item a.nav-link.active { color: #8AB9F1; }
+@media (min-width: 992px) {
+  #mainNav .navbar-nav > li.nav-item > a.nav-link.active,
+  #mainNav .navbar-nav > li.nav-item > a.nav-link.active:active,
+  #mainNav .navbar-nav > li.nav-item > a.nav-link.active:focus,
+  #mainNav .navbar-nav > li.nav-item > a.nav-link.active:hover {
+    color: #fff;
+    background: #2F6FB2;
+  }
+}
+
+/* Sección Portafolio en gris claro */
+#portfolio { background-color: #F4F7FB; }
+.portfolio .portfolio-item .portfolio-item-caption { background-color: rgba(22, 50, 79, 0.88); }
+.portfolio-modal .btn-close { color: #2F6FB2; }
+
+/* Sección Sobre mí en azul medio */
+#about.bg-primary { background-color: #2F6FB2 !important; }
+
+/* Separadores con estrella */
+.divider-custom .divider-custom-line { background-color: #16324F; border-color: #16324F; }
+.divider-custom .divider-custom-icon { color: #16324F; }
+.divider-custom.divider-light .divider-custom-line { background-color: #fff; }
+.divider-custom.divider-light .divider-custom-icon { color: #fff; }
+
+/* Botones */
+.btn-primary {
+  --bs-btn-bg: #2F6FB2;
+  --bs-btn-border-color: #2F6FB2;
+  --bs-btn-hover-bg: #16324F;
+  --bs-btn-hover-border-color: #16324F;
+  --bs-btn-active-bg: #0F2236;
+  --bs-btn-active-border-color: #0F2236;
+  --bs-btn-disabled-bg: #2F6FB2;
+  --bs-btn-disabled-border-color: #2F6FB2;
+  --bs-btn-focus-shadow-rgb: 47, 111, 178;
+}
+
+/* Pie de página */
+.footer { background-color: #0F2236; }
+.copyright { background-color: #0A1828; }
+
+/* Enlaces */
+:root { --bs-link-color: #2F6FB2; --bs-link-hover-color: #16324F; }
+.footer a { color: #8AB9F1; }
