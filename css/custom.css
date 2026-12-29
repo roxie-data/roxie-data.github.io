@@ -62,3 +62,6 @@
 /* Enlaces */
 :root { --bs-link-color: #2F6FB2; --bs-link-hover-color: #16324F; }
 .footer a { color: #8AB9F1; }
+
+/* Tarjeta de proyecto destacado (más grande) */
+.portfolio .portfolio-item.featured { max-width: 56rem; }
