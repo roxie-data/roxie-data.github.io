@@ -65,3 +65,13 @@
 
 /* Tarjeta de proyecto destacado (más grande) */
 .portfolio .portfolio-item.featured { max-width: 56rem; }
+
+/* Etiquetas de herramientas en "Sobre mí" */
+.skill {
+  display: inline-block;
+  padding: 0.35rem 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 999px;
+  font-size: 0.95rem;
+  background: rgba(255, 255, 255, 0.08);
+}
